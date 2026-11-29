@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Robert Birschener — Technology Executive, Solutions Architect & AI Engineer" />
+<img src="./hero.svg" width="100%" alt="Robert Birschener — Technology Executive, Solutions Architect & AI Engineer" />
 
 <a href="https://www.iguana.ia.br">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=I+design+AI+agents+that+run+real+operations.;I+architect+cloud+that+doesn't+wake+you+at+3am.;I+automate+what+humans+shouldn't+be+doing.;Building+technology.+Driving+business." alt="Typing intro" />
@@ -11,7 +11,7 @@
 <a href="https://www.linkedin.com/in/robert-birschener/"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" /></a>
 <a href="https://www.iguana.ia.br"><img src="https://img.shields.io/badge/Iguana_AI-iguana.ia.br-10B981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=020617" /></a>
 <img src="https://img.shields.io/badge/Based_in-Brazil-009739?style=for-the-badge&labelColor=020617" />
-<img src="https://komarev.com/ghpvc/?username=GITHUB_USERNAME&label=Profile+views&color=0ea5e9&style=for-the-badge&labelColor=020617" />
+<img src="https://komarev.com/ghpvc/?username=robertbirchene&label=Profile+views&color=0ea5e9&style=for-the-badge&labelColor=020617" />
 
 </div>
 
@@ -178,13 +178,13 @@ The future belongs to whoever connects **technology, strategy and execution** in
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=020617&title_color=22d3ee&icon_color=34d399&text_color=cbd5e1&rank_icon=github&include_all_commits=true&count_private=true" />
-<img height="165" src="https://streak-stats.demolab.com?user=GITHUB_USERNAME&hide_border=true&background=020617&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=robertbirchene&show_icons=true&hide_border=true&bg_color=020617&title_color=22d3ee&icon_color=34d399&text_color=cbd5e1&rank_icon=github&include_all_commits=true&count_private=true" />
+<img height="165" src="https://streak-stats.demolab.com?user=robertbirchene&hide_border=true&background=020617&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" />
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake.svg" />
-  <img alt="contribution snake" src="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/robertbirchene/robertbirchene/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/robertbirchene/robertbirchene/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/robertbirchene/robertbirchene/output/github-snake-dark.svg" />
 </picture>
 
 </div>
