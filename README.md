@@ -1,215 +1,204 @@
+<div align="center">
 
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=280&text=Robert%20Birschener&fontSize=50&fontColor=ffffff&fontAlignY=38&color=0:020617,50:0f172a,100:0369a1&desc=Technology%20Executive%20%7C%20Solutions%20Architect&descAlignY=58&descSize=20" width="100%" />
-</p>
+<img src="./assets/hero.svg" width="100%" alt="Robert Birschener — Technology Executive, Solutions Architect & AI Engineer" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Inter&weight=600&size=23&duration=3500&pause=1000&color=0EA5E9&center=true&vCenter=true&width=900&lines=Technology+Leadership+%26+Digital+Transformation;Artificial+Intelligence+%26+Intelligent+Automation;Cloud+Architecture+%26+Cybersecurity;Building+Technology.+Driving+Business." />
-</p>
+<a href="https://www.iguana.ia.br">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=3000&pause=900&color=22D3EE&center=true&vCenter=true&width=760&lines=I+design+AI+agents+that+run+real+operations.;I+architect+cloud+that+doesn't+wake+you+at+3am.;I+automate+what+humans+shouldn't+be+doing.;Building+technology.+Driving+business." alt="Typing intro" />
+</a>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/robert-birschener/">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://www.iguana.ia.br">
-    <img src="https://img.shields.io/badge/Iguana_AI-0D1117?style=for-the-badge&logo=googlechrome&logoColor=white" />
-  </a>
-  <img src="https://img.shields.io/badge/Brazil-009739?style=for-the-badge&logoColor=white" />
-</p>
+<br/>
 
----
+<a href="https://www.linkedin.com/in/robert-birschener/"><img src="https://img.shields.io/badge/LinkedIn-Let's_talk-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=020617" /></a>
+<a href="https://www.iguana.ia.br"><img src="https://img.shields.io/badge/Iguana_AI-iguana.ia.br-10B981?style=for-the-badge&logo=googlechrome&logoColor=white&labelColor=020617" /></a>
+<img src="https://img.shields.io/badge/Based_in-Brazil-009739?style=for-the-badge&labelColor=020617" />
+<img src="https://komarev.com/ghpvc/?username=GITHUB_USERNAME&label=Profile+views&color=0ea5e9&style=for-the-badge&labelColor=020617" />
 
-## About Me
+</div>
 
-I am a **Technology Executive, Entrepreneur, Solutions Architect and AI Engineer**, operating at the intersection of business strategy, engineering and innovation.
+<br/>
 
-My background combines computer science, marketing, technology management and hands-on engineering, allowing me to approach complex business challenges from both technical and strategic perspectives.
+## `❯ whoami`
 
-I lead technology operations, design digital ecosystems and build intelligent solutions that improve operational efficiency, reduce costs, strengthen security and enable sustainable business growth.
+**CEO of Iguana Technology. Head of Technology at Confiauto. Still writes the code.**
 
-My work goes beyond software development. It encompasses the entire technology lifecycle — from strategic planning and architectural decisions to infrastructure, implementation, governance and continuous improvement.
+I sit where business strategy meets engineering — I set the roadmap in the boardroom and then go build it. Computer science, marketing and technology management on one side; hands-on architecture, infrastructure and AI on the other.
 
-> I don't build technology for the sake of technology.
-> I build technology that moves businesses forward.
+> **I don't build technology for the sake of technology.**
+> **I build technology that moves businesses forward.**
 
----
+<br/>
 
-## Professional Leadership
+## `❯ ls ~/domains`
 
-| Organization | Role |
-|---|---|
-| **Iguana Technology** | CEO & Technology Executive |
-| **Confiauto** | Head of Technology |
-| **Mares Liderança** | Technology Consultant |
+<table>
+<tr>
+<td width="25%" valign="top">
 
-Throughout my career, I have contributed to technology initiatives involving organizations and business ecosystems such as **Sicredi, Cresol, Unicred, Confiauto, Rhema, AWA and Grupo Primícias**.
+**🧠 AI & Agents**
 
-My experience spans financial services, vehicle protection, enterprise management, energy, public sector solutions and digital products.
+Multi-agent orchestration<br/>
+LLM integration<br/>
+Model Context Protocol<br/>
+Document intelligence<br/>
+Human-in-the-loop
 
----
+</td>
+<td width="25%" valign="top">
 
-## Areas of Expertise
+**☁️ Cloud & Infra**
 
-### Technology Leadership & Strategy
+Cloud-native architecture<br/>
+Containers & virtualization<br/>
+DevOps & CI/CD<br/>
+Observability<br/>
+High availability
 
-- IT management and technology governance
-- Digital transformation
-- Engineering leadership
-- Technology roadmaps and strategic planning
-- Business process optimization
-- Product strategy and development
-- Operational efficiency and cost optimization
+</td>
+<td width="25%" valign="top">
 
-### Artificial Intelligence & Intelligent Systems
+**⚙️ Automation**
 
-- AI agents and autonomous workflows
-- Multi-agent architectures and orchestration
-- Large Language Model integration
-- AI-powered business platforms
-- Intelligent document processing
-- Conversational AI and omnichannel solutions
-- Model Context Protocol (MCP)
-- Human-in-the-loop architectures
+API-driven ecosystems<br/>
+Event-driven systems<br/>
+CRM & ERP integration<br/>
+Omnichannel platforms<br/>
+BI & decision support
 
-### Cloud Architecture & Infrastructure
+</td>
+<td width="25%" valign="top">
 
-- Cloud-native and distributed architectures
-- Infrastructure design and management
-- Containerization and virtualization
-- DevOps and deployment automation
-- Observability and infrastructure monitoring
-- High-availability architecture
-- Infrastructure security and access management
+**🛡️ Security**
 
-### Enterprise Automation & Integration
+Security architecture<br/>
+Identity & access<br/>
+Zero Trust<br/>
+Vulnerability assessment<br/>
+Secure development
 
-- API-driven business ecosystems
-- Event-driven architectures
-- CRM and ERP integrations
-- Intelligent workflow automation
-- Financial and operational automation
-- Omnichannel communication platforms
-- Business intelligence and decision-support systems
+</td>
+</tr>
+</table>
 
-### Cybersecurity
+<details>
+<summary><b>＋ Expand the full map — leadership, strategy and everything in between</b></summary>
+<br/>
 
-- Application and infrastructure security
-- Identity and access management
-- Security architecture
-- Vulnerability assessment
-- Data protection and database security
-- Secure development practices
-- Zero Trust principles
+**Technology Leadership & Strategy** — IT management and governance · digital transformation · engineering leadership · technology roadmaps · business process optimization · product strategy · operational efficiency and cost optimization
 
----
+**Artificial Intelligence & Intelligent Systems** — AI agents and autonomous workflows · multi-agent architectures · LLM integration · AI-powered business platforms · intelligent document processing · conversational AI and omnichannel · Model Context Protocol (MCP) · human-in-the-loop architectures
 
-## Technology Ecosystem
+**Cloud Architecture & Infrastructure** — cloud-native and distributed architectures · infrastructure design · containerization and virtualization · DevOps and deployment automation · observability and monitoring · high availability · infrastructure security and access management
 
-### Languages & Frameworks
+**Enterprise Automation & Integration** — API-driven ecosystems · event-driven architectures · CRM and ERP integrations · intelligent workflow automation · financial and operational automation · omnichannel communication · business intelligence
 
-<p>
-  <img src="https://skillicons.dev/icons?i=ts,js,python,php,go,nodejs,nextjs,react,laravel&perline=9" />
-</p>
+**Cybersecurity** — application and infrastructure security · identity and access management · security architecture · vulnerability assessment · data protection and database security · secure development · Zero Trust
 
-### Infrastructure & DevOps
+</details>
 
-<p>
-  <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,nginx,aws,cloudflare,grafana,prometheus&perline=9" />
-</p>
+<br/>
 
-### Databases & Backend
+## `❯ cat ~/career.log`
 
-<p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase&perline=9" />
-</p>
+| | Organization | Role |
+|:-:|---|---|
+| 🦎 | **Iguana Technology** | CEO & Technology Executive |
+| 🚗 | **Confiauto** | Head of Technology |
+| 🧭 | **Mares Liderança** | Technology Consultant |
 
-### Artificial Intelligence & Automation
+Technology initiatives across ecosystems such as **Sicredi · Cresol · Unicred · Confiauto · Rhema · AWA · Grupo Primícias** — spanning financial services, vehicle protection, enterprise management, energy, public sector and digital products.
 
-<p>
-  <img src="https://img.shields.io/badge/OpenAI-111827?style=for-the-badge&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Anthropic-D97757?style=for-the-badge&logo=anthropic&logoColor=white" />
-  <img src="https://img.shields.io/badge/Google_Gemini-4285F4?style=for-the-badge&logo=google&logoColor=white" />
-  <img src="https://img.shields.io/badge/n8n-EA4B71?style=for-the-badge&logo=n8n&logoColor=white" />
-  <img src="https://img.shields.io/badge/MCP-111827?style=for-the-badge" />
-</p>
+<br/>
 
-### Engineering & Infrastructure Tools
+## `❯ stack --list`
 
-<p>
-  <img src="https://img.shields.io/badge/Proxmox-E57000?style=for-the-badge&logo=proxmox&logoColor=white" />
-  <img src="https://img.shields.io/badge/Coolify-6B16ED?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Tailscale-242424?style=for-the-badge&logo=tailscale&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" />
-</p>
+<div align="center">
 
----
+<img src="https://skillicons.dev/icons?i=ts,js,python,go,php,nodejs,nextjs,react,laravel&theme=dark&perline=9" /><br/>
+<img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,kubernetes,nginx,aws,cloudflare,githubactions,git&theme=dark&perline=9" /><br/>
+<img src="https://skillicons.dev/icons?i=postgres,mysql,redis,supabase,grafana,prometheus&theme=dark&perline=9" />
 
-## What I Build
+<br/><br/>
 
-```text
-01  Enterprise AI platforms and intelligent agents
-02  Multi-agent orchestration environments
-03  Cloud infrastructure and distributed systems
-04  Business automation and integration platforms
-05  Executive dashboards and operational intelligence
-06  Omnichannel communication ecosystems
-07  Secure enterprise applications
-08  Digital products designed to solve real problems
+<img src="https://img.shields.io/badge/Anthropic-D97757?style=flat-square&logo=anthropic&logoColor=white" />
+<img src="https://img.shields.io/badge/OpenAI-111827?style=flat-square&logo=openai&logoColor=white" />
+<img src="https://img.shields.io/badge/Gemini-4285F4?style=flat-square&logo=googlegemini&logoColor=white" />
+<img src="https://img.shields.io/badge/MCP-0F172A?style=flat-square&logo=modelcontextprotocol&logoColor=white" />
+<img src="https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white" />
+<img src="https://img.shields.io/badge/Proxmox-E57000?style=flat-square&logo=proxmox&logoColor=white" />
+<img src="https://img.shields.io/badge/Coolify-6B16ED?style=flat-square" />
+<img src="https://img.shields.io/badge/Tailscale-242424?style=flat-square&logo=tailscale&logoColor=white" />
+
+</div>
+
+<br/>
+
+## `❯ cat now.yaml`
+
+```yaml
+building:
+  - autonomous & semi-autonomous AI agents
+  - AI-native enterprise products
+  - agent orchestration with persistent context
+  - centralized operational intelligence
+  - executive decision-support systems
+running_on:  secure, scalable cloud environments
+shipping:    "01 enterprise AI platforms · 02 multi-agent environments · 03 distributed systems ·
+              04 automation & integration · 05 executive dashboards · 06 omnichannel ecosystems ·
+              07 secure enterprise apps · 08 products that solve real problems"
+status:      🟢 in production
 ```
 
----
+<br/>
 
-## Current Focus
+## `❯ git diff principles`
 
-I am currently focused on building the next generation of intelligent enterprise environments, where artificial intelligence, automation, infrastructure and business operations work as a unified ecosystem.
-
-My primary areas of development include:
-
-- Autonomous and semi-autonomous AI agents
-- AI-native enterprise products
-- Agent orchestration and persistent context
-- Centralized operational intelligence
-- Secure and scalable cloud environments
-- Intelligent business process automation
-- Executive decision-support systems
-
----
-
-## Engineering Principles
-
-```text
-Business value      > Technical complexity
-Architecture        > Improvisation
-Automation          > Repetitive operations
-Security by design  > Reactive security
-Observability       > Assumptions
-Scalability         > Temporary solutions
-Execution           > Hype
+```diff
++ business value        over   technical complexity
++ architecture          over   improvisation
++ automation            over   repetitive operations
++ security by design    over   reactive security
++ observability         over   assumptions
++ scalability           over   temporary solutions
++ execution             over   hype
+- hype
 ```
 
----
+<br/>
 
-## My Perspective on Technology
+## `❯ man future`
 
-Artificial intelligence is changing the economics of software development.
+AI is changing the economics of software. **Code is becoming a commodity.**
+The edge now lives in understanding the business problem, choosing the right architecture, orchestrating intelligent systems — and actually executing.
 
-Code is becoming a commodity. The real competitive advantage lies in understanding business problems, designing the right architecture, orchestrating intelligent systems and executing effectively.
+The future belongs to whoever connects **technology, strategy and execution** into measurable outcomes.
 
-The future belongs to those who can connect technology, strategy and execution into measurable business outcomes.
+<br/>
 
----
+## `❯ git log --stats`
 
-<p align="center">
-  <strong>Technology is the foundation.</strong><br/>
-  <strong>Intelligence is the multiplier.</strong><br/>
-  <strong>Business impact is the objective.</strong>
-</p>
+<div align="center">
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/robert-birschener/">
-    Let's connect on LinkedIn
-  </a>
-</p>
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=GITHUB_USERNAME&show_icons=true&hide_border=true&bg_color=020617&title_color=22d3ee&icon_color=34d399&text_color=cbd5e1&rank_icon=github&include_all_commits=true&count_private=true" />
+<img height="165" src="https://streak-stats.demolab.com?user=GITHUB_USERNAME&hide_border=true&background=020617&ring=22D3EE&fire=34D399&currStreakLabel=22D3EE&sideLabels=CBD5E1&currStreakNum=F8FAFC&sideNums=F8FAFC&dates=64748B&stroke=1E293B" />
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&section=footer&color=0:020617,50:0f172a,100:0369a1" width="100%" />
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake.svg" />
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/GITHUB_USERNAME/GITHUB_USERNAME/output/github-snake-dark.svg" />
+</picture>
+
+</div>
+
+<br/>
+
+<div align="center">
+
+### Technology is the foundation. Intelligence is the multiplier. **Business impact is the objective.**
+
+<br/>
+
+<a href="https://www.linkedin.com/in/robert-birschener/"><img src="https://img.shields.io/badge/❯_Let's_build_something-0EA5E9?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+
+</div>
+
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:020617,50:0f172a,100:047857" width="100%" />
