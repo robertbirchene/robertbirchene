@@ -1,0 +1,141 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Robert Birschener — Technology Executive, Solutions Architect and AI Engineer">
+  <defs>
+    <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="55%" stop-color="#22d3ee"/>
+      <stop offset="100%" stop-color="#34d399"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.55"/>
+      <stop offset="100%" stop-color="#0ea5e9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="scan" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#22d3ee" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#22d3ee" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#22d3ee" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="fadeMask" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fff" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#fff" stop-opacity="0.05"/>
+    </linearGradient>
+    <mask id="gridMask"><rect width="1200" height="420" fill="url(#fadeMask)"/></mask>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#1e293b" stroke-width="1"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="420" rx="22"/></clipPath>
+    <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="6"/>
+    </filter>
+  </defs>
+
+  <style>
+    .sans { font-family: 'Segoe UI', Inter, -apple-system, 'Helvetica Neue', Arial, sans-serif; }
+    .mono { font-family: 'JetBrains Mono', 'Cascadia Code', Consolas, 'SF Mono', Menlo, monospace; }
+
+    .glow { animation: breathe 7s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    .glow.b { animation-delay: -3.5s; }
+    @keyframes breathe { 0%,100% { opacity: .65; transform: scale(1); } 50% { opacity: 1; transform: scale(1.12); } }
+
+    .scanline { animation: sweep 6s linear infinite; }
+    @keyframes sweep { from { transform: translateX(-400px); } to { transform: translateX(1300px); } }
+
+    .rise { opacity: 0; animation: rise .9s cubic-bezier(.2,.8,.2,1) forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+
+    .type { clip-path: inset(0 100% 0 0); animation: type 1s steps(26, end) forwards; }
+    @keyframes type { to { clip-path: inset(0 0 0 0); } }
+
+    .show { opacity: 0; animation: show .45s ease-out forwards; }
+    @keyframes show { to { opacity: 1; } }
+
+    .caret { animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+
+    .pulse { animation: pulse 2s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .35; } }
+
+    .ring { animation: ring 2s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes ring { from { opacity: .7; transform: scale(1); } to { opacity: 0; transform: scale(3); } }
+
+    .node { animation: pulse 3s ease-in-out infinite; }
+    .edge { stroke-dasharray: 4 6; animation: flow 3s linear infinite; }
+    @keyframes flow { to { stroke-dashoffset: -40; } }
+  </style>
+
+  <g clip-path="url(#frame)">
+    <!-- background -->
+    <rect width="1200" height="420" fill="#020617"/>
+    <rect width="1200" height="420" fill="url(#grid)" mask="url(#gridMask)"/>
+    <ellipse class="glow" cx="230" cy="90" rx="420" ry="260" fill="url(#glowA)"/>
+    <ellipse class="glow b" cx="1050" cy="400" rx="420" ry="260" fill="url(#glowB)"/>
+    <rect class="scanline" x="0" y="0" width="260" height="420" fill="url(#scan)"/>
+
+    <!-- agent mesh (decorative) -->
+    <g opacity=".55">
+      <path class="edge" d="M640 360 L720 385 L800 355 L880 392 M720 385 L760 410" stroke="#10b981" stroke-width="1.2" fill="none"/>
+      <circle class="node" cx="640" cy="360" r="3.5" fill="#34d399"/>
+      <circle class="node" cx="720" cy="385" r="3.5" fill="#22d3ee" style="animation-delay:-1s"/>
+      <circle class="node" cx="800" cy="355" r="3.5" fill="#34d399" style="animation-delay:-2s"/>
+      <circle class="node" cx="880" cy="392" r="3.5" fill="#22d3ee" style="animation-delay:-.5s"/>
+    </g>
+
+    <!-- left column -->
+    <g class="rise" style="animation-delay:.1s">
+      <rect x="70" y="62" width="318" height="32" rx="16" fill="#0f172a" stroke="#1e3a5f"/>
+      <circle class="ring" cx="92" cy="78" r="5" fill="#34d399"/>
+      <circle class="pulse" cx="92" cy="78" r="5" fill="#34d399"/>
+      <text x="108" y="83" class="mono" font-size="13" fill="#94a3b8" letter-spacing="1.5">BUILDING AI-NATIVE ENTERPRISES</text>
+    </g>
+
+    <g class="rise sans" style="animation-delay:.3s">
+      <text x="66" y="178" font-size="78" font-weight="800" fill="#f8fafc" letter-spacing="-2.5">Robert</text>
+      <text x="66" y="258" font-size="78" font-weight="800" fill="url(#nameGrad)" letter-spacing="-2.5">Birschener</text>
+    </g>
+
+    <text class="rise sans" style="animation-delay:.55s" x="70" y="302" font-size="20" fill="#94a3b8">
+      Technology Executive <tspan fill="#0ea5e9">·</tspan> Solutions Architect <tspan fill="#0ea5e9">·</tspan> AI Engineer
+    </text>
+
+    <g class="rise mono" style="animation-delay:.8s" font-size="13">
+      <rect x="70" y="326" width="204" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+      <text x="84" y="346" fill="#cbd5e1"><tspan fill="#34d399">CEO</tspan> @ Iguana Technology</text>
+      <rect x="284" y="326" width="244" height="30" rx="8" fill="#0b1220" stroke="#1e293b"/>
+      <text x="298" y="346" fill="#cbd5e1"><tspan fill="#38bdf8">Head of Tech</tspan> @ Confiauto</text>
+    </g>
+
+    <!-- terminal -->
+    <g class="rise" style="animation-delay:.5s">
+      <rect x="690" y="58" width="456" height="276" rx="14" fill="#060d1d" opacity=".55" filter="url(#soft)" transform="translate(0 10)"/>
+      <rect x="690" y="58" width="456" height="276" rx="14" fill="#0b1220" stroke="#1e293b"/>
+      <path d="M690 72a14 14 0 0 1 14-14h428a14 14 0 0 1 14 14v22H690z" fill="#0f172a"/>
+      <line x1="690" y1="94" x2="1146" y2="94" stroke="#1e293b"/>
+      <circle cx="712" cy="76" r="6" fill="#f87171"/>
+      <circle cx="732" cy="76" r="6" fill="#fbbf24"/>
+      <circle cx="752" cy="76" r="6" fill="#34d399"/>
+      <text x="918" y="81" class="mono" font-size="12" fill="#64748b" text-anchor="middle">robert@iguana: ~</text>
+    </g>
+
+    <g class="mono" font-size="14">
+      <text class="type" style="animation-delay:1.3s" x="712" y="128"><tspan fill="#34d399">❯</tspan> <tspan fill="#e2e8f0">whoami</tspan></text>
+      <text class="show" style="animation-delay:2.3s" x="712" y="152" fill="#94a3b8">tech executive who still ships code</text>
+
+      <text class="type" style="animation-delay:2.9s" x="712" y="188"><tspan fill="#34d399">❯</tspan> <tspan fill="#e2e8f0">cat focus.txt</tspan></text>
+      <text class="show" style="animation-delay:3.9s" x="712" y="212" fill="#94a3b8">ai agents · cloud · automation · security</text>
+
+      <text class="type" style="animation-delay:4.5s" x="712" y="248"><tspan fill="#34d399">❯</tspan> <tspan fill="#e2e8f0">./deploy --to production</tspan></text>
+      <text class="show" style="animation-delay:5.6s" x="712" y="272" fill="#34d399">✔ business impact delivered</text>
+
+      <g class="show" style="animation-delay:6.1s">
+        <text x="712" y="308"><tspan fill="#34d399">❯</tspan></text>
+        <rect class="caret" x="728" y="296" width="9" height="16" fill="#22d3ee"/>
+      </g>
+    </g>
+
+    <!-- frame -->
+    <rect x=".5" y=".5" width="1199" height="419" rx="22" fill="none" stroke="#1e293b"/>
+  </g>
+</svg>
